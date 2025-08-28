@@ -1,0 +1,11 @@
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\bin\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.exe.config
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\bin\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.exe
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\bin\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.pdb
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_SistemaProyectos.csproj.AssemblyReference.cache
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.exe.config
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.MainForm.resources
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.Properties.Resources.resources
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_SistemaProyectos.csproj.GenerateResource.cache
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_SistemaProyectos.csproj.CoreCompileInputs.cache
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.exe
+D:\Copia USB 28-08-2025\2DAM\Interfaces\WF_SistemaProyectos\WF_SistemaProyectos\obj\Debug\WF_ProyectoInterfaces2EVA_JorgeHerraizSoler.pdb

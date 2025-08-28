@@ -1,0 +1,53 @@
+-- Crear base de datos llamada proyectos
+
+-- Tabla Clientes
+CREATE TABLE Clientes (
+    NumCli INT IDENTITY(1,1) PRIMARY KEY,
+    NombreCli VARCHAR(100) NOT NULL,
+    CodigoPostal VARCHAR(10) NOT NULL,
+    Pais VARCHAR(50) NOT NULL,
+    Provincia VARCHAR(50)NOT NULL,
+    Calle VARCHAR(100) NOT NULL,
+    tfno1 VARCHAR(9) NOT NULL,
+    tfno2 VARCHAR(9),
+    tfno3 VARCHAR(9)
+);
+
+-- Tabla Proyectos
+CREATE TABLE Proyectos (
+    Id_proyecto INT IDENTITY(1,1) PRIMARY KEY,
+    NumCli INT NOT NULL,
+    NombreProyecto VARCHAR(100) NOT NULL,
+    DescripcionCorta VARCHAR(150) NOT NULL,
+    PalabrasSEO VARCHAR(100) NOT NULL,
+    FechaEncargo DATE NOT NULL,
+    FechaFinalizacion DATE NOT NULL,
+    PrecioTotalConIVA DECIMAL(10,2) NOT NULL,
+    FOREIGN KEY (NumCli) REFERENCES Clientes(NumCli)
+);
+
+-- Tabla Tareas
+CREATE TABLE Tareas (
+    IdTarea INT IDENTITY(1,1) PRIMARY KEY,
+    TituloTarea VARCHAR(100) NOT NULL,
+    DescripcionTarea VARCHAR(150)NOT NULL,
+    PrecioTarea DECIMAL(10,2) NOT NULL,
+    IvaTarea INT NOT NULL
+);
+
+-- Tabla Linea_Tareas_Asignadas
+CREATE TABLE Linea_Tareas_Asignadas (
+    NumLinea INT IDENTITY(1,1),
+    Id_proyecto INT,
+    IdTarea INT NOT NULL,
+    Duracion INT NOT NULL,
+    Prioridad INT NOT NULL,
+    PRIMARY KEY (NumLinea, Id_proyecto),
+    FOREIGN KEY (Id_proyecto) REFERENCES Proyectos(Id_proyecto),
+    FOREIGN KEY (IdTarea) REFERENCES Tareas(IdTarea)
+);
+
+-- Índices para mejorar el rendimiento
+CREATE INDEX IX_Proyectos_NumCli ON Proyectos(NumCli);
+CREATE INDEX IX_Linea_Tareas_IdProyecto ON Linea_Tareas_Asignadas(Id_proyecto);
+CREATE INDEX IX_Linea_Tareas_IdTarea ON Linea_Tareas_Asignadas(IdTarea);
